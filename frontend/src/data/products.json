@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Nike Air Zoom",
+    "price": 9500,
+    "image": "/images/chelsea home.jpg",
+    "description": "High-quality running shoes"
+  },
+  {
+    "id": 2,
+    "name": "Adidas Ultra Boost",
+    "price": 8700,
+    "image": "/Chelsea.jpg",
+    "description": "Stylish and comfortable trainers"
+  },
+  {
+    "id": 3,
+    "name": "Puma RS-X",
+    "price": 8300,
+    "image": "/images/arsenal.jpg",
+    "description": "Trendy sneakers for everyday wear"
+  }
+]
